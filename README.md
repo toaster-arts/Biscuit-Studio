@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="256" height="256" alt="biscuit_logo" src="https://github.com/user-attachments/assets/aa0ed2ed-11cf-498e-9d19-7ccf9368c955" />
+ <img width="250" height="250" alt="biscuit_logo" src="https://github.com/user-attachments/assets/88d0d385-aea1-423c-9961-4a4f2251a1d6" />
+
 
 </p>
 
