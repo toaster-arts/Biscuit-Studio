@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/toaster-arts/Biscuit-Studio/releases"><img src="https://img.shields.io/badge/version-1.0.1-F0A049?style=flat-square&labelColor=174B58" alt="Version 1.0.1" /></a>
+  <a href="https://github.com/toaster-arts/Biscuit-Studio/releases"><img src="https://img.shields.io/badge/version-1.0.1-F0A049?style=flat-square&labelColor=174B58" alt="Version 1.0.2" /></a>
   <img src="https://img.shields.io/badge/platform-Windows-2D7784?style=flat-square&labelColor=174B58" alt="Platform Windows" />
   <img src="https://img.shields.io/badge/languages-ES%20%2F%20EN-C2682A?style=flat-square&labelColor=174B58" alt="Languages ES / EN" />
 </p>
