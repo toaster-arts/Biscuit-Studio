@@ -79,4 +79,4 @@ Found an issue? Check the guide and template on the **[Bug Report](https://toast
 <p align="center">
   Desarrollado por / Developed by <strong>Cristopher a.k.a. Toaster-Arts</strong>
 </p>
-![Uploading biscuit_logo.png…]()
+
