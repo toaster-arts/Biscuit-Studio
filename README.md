@@ -26,33 +26,6 @@
 
 ---
 
-## Español
-
-**Biscuit Studio** es una aplicación independiente de dibujo vectorial y animación 2D creada por **Cristopher a.k.a. Toaster-Arts**, pensada para trabajar de forma ágil, directa e intuitiva.
-
-Combina herramientas clásicas de dibujo vectorial —como *Merge Drawing*, sistema de símbolos con biblioteca y línea de tiempo cuadro a cuadro— con filtros acelerados por GPU para lograr acabados de animación tradicional en acetato (*Cell Animation*) e impresión de cómic vintage (*ComicPrint*).
-
-### Características principales
-
-- **Merge Drawing y trazos variables:** Fusión y corte automático de líneas y rellenos, con trazos Bézier de grosor variable editables en 7 formas de punta.
-- **Símbolos y Biblioteca:** Anidamiento jerárquico, reutilización de elementos, vista previa arrastrable al escenario y transformación libre.
-- **Línea de tiempo, Onion Skin y V-Cam:** Animación multicapa cuadro a cuadro, papel cebolla personalizable y cámara 2D interactiva en vivo.
-- **Filtros acelerados por GPU:** *Cell Animation* con textura y polvo de acetato, *ComicPrint* con semitonos Ben-Day, Glow (con modo borde sólido), Bevel y gradientes.
-- **Proyectos `.bcu` y multipestaña:** Aislamiento por documento, paletas de color guardadas en cada archivo y motor de texto vectorial no destructivo.
-- **Interfaz bilingüe:** Disponible completamente en **Español** e **Inglés**.
-
-### Descarga
-
-Descarga la última versión para Windows desde la sección de **[Releases](https://github.com/toaster-arts/Biscuit-Studio/releases)**.
-
-### Reportar un bug
-
-¿Encontraste algún fallo? Revisa la guía de cómo hacer un reporte claro en **[Bug Report](https://toaster-arts.github.io/Biscuit-Studio/#bug-report)** y abre un nuevo issue en **[GitHub Issues](https://github.com/toaster-arts/Biscuit-Studio/issues/new)** indicando tu versión de Biscuit Studio, pasos para reproducirlo y capturas o un archivo `.bcu` de ejemplo si es posible.
-
----
-
-## English
-
 **Biscuit Studio** is an independent 2D vector drawing and animation application created by **Cristopher a.k.a. Toaster-Arts**, designed for a fast, direct, and intuitive creative workflow.
 
 It combines classic vector drawing tools —such as *Merge Drawing*, a hierarchical symbol library, and a frame-by-frame timeline— with real-time GPU filters for traditional cel animation (*Cell Animation*) and vintage comic printing (*ComicPrint*).
