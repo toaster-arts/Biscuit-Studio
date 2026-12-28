@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="https://biscuit-studio.pages.dev/">Sitio Oficial / Official Site</a> &bull;
-  <a href="https://github.com/toaster-arts/Biscuit-Studio/releases">Descargar / Download</a> &bull;
+  <a href="https://biscuit-studio.pages.dev/">Official Site</a> &bull;
+  <a href="https://github.com/toaster-arts/Biscuit-Studio/releases">Download</a> &bull;
   <a href="https://biscuit-studio.pages.dev/#patchnotes">Patch Notes</a> &bull;
-  <a href="https://github.com/toaster-arts/Biscuit-Studio/issues/new">Reportar Bug / Report a Bug</a>
+  <a href="https://github.com/toaster-arts/Biscuit-Studio/issues/new">Report a Bug</a>
 </p>
 
 ---
