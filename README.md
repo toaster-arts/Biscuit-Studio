@@ -56,5 +56,5 @@ Found an issue? Check the guide and template on the **[Bug Report](https://biscu
 ---
 
 <p align="center">
-  Desarrollado por / Developed by <strong>Cristopher a.k.a. Toaster-Arts</strong>
+Developed by <strong>Cristopher a.k.a. Toaster-Arts</strong>
 
